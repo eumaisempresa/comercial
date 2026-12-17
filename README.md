@@ -1,11 +1,14 @@
-# EU⁺ Empresa — Plataformas
+# EU⁺ Empresa — área comercial
 
-Site comercial do Ecossistema EU⁺ publicado em `https://eumaisempresa.com.br/`.
+Site comercial do Ecossistema EU⁺, publicado em `https://eumaisempresa.com.br/`.
 
-- O domínio principal apresenta as plataformas comerciais.
-- Páginas das plataformas ficam sob `/plataformas/<nome>/`.
-- O institucional está em `https://institucional.eumaisempresa.com.br/`.
-- A abordagem AILs está em `https://ails.eumaisempresa.com.br/`.
-- Página de Bruno Vieira: `https://brunovieira.eumaisempresa.com.br/`.
+A página principal apresenta as seis plataformas — Vida, Negócio, Empreender, Missão, Executivo e Gestor — e também organiza o acesso a:
 
-O `CNAME` declara o domínio personalizado para GitHub Pages. O DNS do domínio deve apontar ao GitHub Pages separadamente.
+- AILs (Ambientes Inteligentes Leves): `https://ails.eumaisempresa.com.br/`.
+- Sou Mais (Sou⁺): `https://soumais.eumaisempresa.com.br/`.
+- Revista Gestão e Futuro⁺: `https://institucional.eumaisempresa.com.br/gestao-e-futuro/`.
+- Catálogo de trilhas de formação: `https://trilhas.eumaisempresa.com.br/`.
+
+A revista mantém sua página no site institucional; cursos e trilhas permanecem na área comercial. O site institucional está em `https://institucional.eumaisempresa.com.br/`.
+
+O `CNAME` declara o domínio personalizado para GitHub Pages. O DNS do domínio é configurado separadamente.
